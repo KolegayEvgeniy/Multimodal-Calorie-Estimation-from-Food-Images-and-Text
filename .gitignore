@@ -1,0 +1,19 @@
+.venv
+
+data/images
+data/dish.csv
+data/ingredients.csv
+
+notebook.ipynb
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Модели и большие файлы
+*.pt
+*.pth
+*.h5
+*.pkl
